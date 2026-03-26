@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repo Repro Debug"
+  short_description: "Analyze, run, debug GitHub repos"
+  default_prompt: "Use $repro-debug-repo to inspect this repository, set up the environment, make it run, create VS Code launch.json, and suggest strategic breakpoints."
